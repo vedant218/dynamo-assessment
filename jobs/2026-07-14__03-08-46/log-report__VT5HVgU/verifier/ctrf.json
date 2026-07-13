@@ -1,0 +1,68 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 5,
+            "passed": 4,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783978730.4556086,
+            "stop": 1783978730.467218
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0003668340000331227,
+                "start": 1783978730.462057,
+                "stop": 1783978730.4625683,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_nonempty",
+                "status": "passed",
+                "duration": 0.0003198759999918366,
+                "start": 1783978730.4626417,
+                "stop": 1783978730.4630518,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_total_requests",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.00037058399999523317,
+                "start": 1783978730.4631248,
+                "stop": 1783978730.466243,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_total_requests():\n        \"\"\"The report's total_requests matches the true request count.\"\"\"\n        report = json.loads(Path(\"/app/report.json\").read_text())\n>       assert report[\"total_requests\"] == 6, \"total_requests does not match the true request count\"\nE       AssertionError: total_requests does not match the true request count\nE       assert 12 == 6\n\n/tests/test_outputs.py:18: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            },
+            {
+                "name": "test_outputs.py::test_unique_ips",
+                "status": "passed",
+                "duration": 0.0002858330000776732,
+                "start": 1783978730.4663086,
+                "stop": 1783978730.466673,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_top_path",
+                "status": "passed",
+                "duration": 0.00028287499998214116,
+                "start": 1783978730.4667306,
+                "stop": 1783978730.4670942,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            }
+        ]
+    }
+}

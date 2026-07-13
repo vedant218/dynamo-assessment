@@ -8,7 +8,7 @@ with open("/app/access.log") as f:
         line = line.strip()
         if not line:
             continue
-        total += 1
+        total += 2
         ips.add(line.split()[0])
         m = re.search(r'"(?:GET|POST|PUT|DELETE|HEAD|PATCH) (\S+) ', line)
         if m:
